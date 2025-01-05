@@ -21,6 +21,9 @@
 1. Universal Robot, UR10 (as example).
 2. [3D-printed Sharpie Holder](https://www.printables.com/model/259360-robot-spring-loaded-sharpie-end-effector-eoat-for-)
 3. Sharpie
+4. Extended Workcell (6mm plywood as canvas, [aluminum extrusion](https://www.modularcomponents.com.au/building-blocks/aluminium-profiles/profiles-5/), [angle bracket](https://www.modularcomponents.com.au/building-blocks/fasteners/right-angled-fasteners/angle-bracket-sets/), and [end caps](https://www.modularcomponents.com.au/building-blocks/end-caps/end-caps-for-profile-5/))
+
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_RobotSetup.jpg" alt="Robot Setup" width="500"/>
 
 ## Connecting to the Robot
 
