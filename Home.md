@@ -11,7 +11,7 @@ This Wiki is organized into the following sections:
 2. [**Usage Instruction**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/02_Usage-Instructions)  
    Tutorials and guides for using the system, from basic setup to advanced polishing tasks.
 
-3. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/03_Common-Issues-and-Solutions)  
+3. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/03_Troubleshooting-and-FAQ)  
    Troubleshooting guide for common errors and FAQs.
 
 4. [**References and Resources**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/04_References-and-Resources)  
