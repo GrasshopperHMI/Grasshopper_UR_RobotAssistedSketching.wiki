@@ -27,11 +27,11 @@ The final section provides real-time feedback to users, indicating potential iss
 > [!WARNING]  
 > As a rule of thumb, leave **Sections 3** and **5** unchanged unless you have domain expertise.
 
-# Interacting with Design Parameters
+## Interacting with Design Parameters
 
 Several design parameters have been set up to allow user interaction:
 
-## Canvas Parameters
+### Canvas Parameters
 - **Height**: By default, the canvas height is set to 6mm (e.g., for plywood). You can adjust this parameter as needed.
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry.gif" alt="CanvasGeometry01" width="500"/>
 
@@ -40,12 +40,12 @@ Several design parameters have been set up to allow user interaction:
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry02.gif" alt="CanvasGeometry02" width="500"/>
 
 
-## End Effector
+### End Effector 
 The **offset from the end-effector** refers to the height of the pen or sharpie relative to the robot's end-effector. Adjust this parameter to see its impact in the Rhino/Grasshopper environment.
 
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_EndEffectorDesignParameter.gif" alt="EndEffectorDesignParameter" width="500"/>
 
-## Reference Images
+### Reference Images
 - [Exercise A](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/GrasshopperFiles/GH_UR_RoboticAssistedSketchingWithImageSampler.gh): Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](https://www.youtube.com/watch?v=lzEvzS_YEc0) to learn how to replace the image with one of your choice.
 - [Exercise B](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/GrasshopperFiles/GH_UR_RoboticAssistedSketchingWithRooster_Basic.gh): Uses the Rooster plugin to vectorize raster images. Detailed steps for replacing the image are outlined in the exercise.
 
