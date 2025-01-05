@@ -48,6 +48,8 @@ The **offset from the end-effector** refers to the height of the pen or sharpie 
 - **Exercise A**: Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](https://www.youtube.com/watch?v=lzEvzS_YEc0) to learn how to replace the image with one of your choice.
 - **Exercise B**: Uses the Rooster plugin to vectorize raster images. Detailed steps for replacing the image are outlined in the exercise.
 
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_RasteriseWithRooster.png" alt="Rooster" width="500"/>
+
 ## Visualization Section
 ### Alert system
 Robots have physical and operational limitations, including:
@@ -65,4 +67,4 @@ To overcome the file size limitation, you can use FTP with FileZilla to transfer
 ### Visualize Robot Motion
 Additionally, the visualization tool in Grasshopper allows users to simulate the robot's trajectory. Click **"Visualize Robot Trajectories"** to enable this feature. It is strongly recommended to simulate the movement before sending commands to the physical robot.
 
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_TooMuchTargets.gif" alt="drawing" width="500"/>
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_ActivateAnimation.png" alt="Animation" width="500"/>
