@@ -8,7 +8,7 @@ This Wiki is organized into the following sections:
 1. [**Setup and Installation**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/01_Setup-and-Installation)  
    Step-by-step instructions for installing the required software, configuring your UR10, and connecting it to Grasshopper.
 
-2. [**Usage**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/02_Usage)  
+2. [**Usage Instruction**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/02_Usage-Instructions)  
    Tutorials and guides for using the system, from basic setup to advanced polishing tasks.
 
 3. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/03_Common-Issues-and-Solutions)  
