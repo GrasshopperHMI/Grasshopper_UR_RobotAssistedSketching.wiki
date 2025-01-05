@@ -35,13 +35,14 @@ Several design parameters have been set up to allow user interaction:
 - **Height**: By default, the canvas height is set to 6mm (e.g., for plywood). You can adjust this parameter as needed.
 - **Size**: The canvas size is dictated by the aluminum extrusion, referenced from the Rhino geometry. Moving the extrusion in Rhino adjusts the canvas size.
 
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry.gif" alt="drawing" width="500"/>
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry02.gif" alt="drawing" width="500"/>
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry.gif" alt="CanvasGeometry01" width="500"/>
+
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry02.gif" alt="CanvasGeometry02" width="500"/>
 
 ## End Effector
 The **offset from the end-effector** refers to the height of the pen or sharpie relative to the robot's end-effector. Adjust this parameter to see its impact in the Rhino/Grasshopper environment.
 
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_EndEffectorDesignParameter.gif" alt="drawing" width="500"/>
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_EndEffectorDesignParameter.gif" alt="EndEffectorDesignParameter" width="500"/>
 
 ## Reference Images
 - **Exercise A**: Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](https://www.youtube.com/watch?v=lzEvzS_YEc0) to learn how to replace the image with one of your choice.
