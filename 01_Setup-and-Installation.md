@@ -34,6 +34,7 @@
 
 3. Do a [`ping` test](https://www.howtogeek.com/355664/how-to-use-ping-to-test-your-network/) to check your connectivity.
 
+> [!IMPORTANT]  
 > `Windows Users`: if the ping test fails, your firewall is likely blocking incoming and/or outgoing connections. See troubleshouting tips [here](https://windowsreport.com/windows-10-unable-to-ping-other-computers/#:~:text=What%20can%20I%20do%20if%20I%20can%E2%80%99t%20ping%20other%20computers%20in%20Windows%2010%3F).
 
 4. Once you get a response from the `ping`, you are ready to send a program to the robot.
