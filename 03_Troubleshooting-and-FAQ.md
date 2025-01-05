@@ -1,3 +1,5 @@
+This wiki page is dedicate for common issues that users may encounter and their solutions. 
+
 ## Plugins
 **Problem:**
 Unable to install plugins on the workstation.
