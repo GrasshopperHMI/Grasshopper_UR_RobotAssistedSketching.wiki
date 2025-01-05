@@ -1,12 +1,13 @@
-# Usage Instructions
-
 This section provides detailed steps for using the Grasshopper definitions effectively.
 
-## 1. Using Grasshopper Definitions with Rhino Geometry
-Many components in the Grasshopper definitions reference Rhino geometry. It is strongly recommended to use both assets in tandem to ensure proper functionality.
+> [!IMPORTANT]  
+> Many components in the Grasshopper definitions reference Rhino geometry. It is strongly recommended to use both assets in tandem to ensure proper functionality.
 
-## 2. Structure of Grasshopper Definitions
+## Structure of Grasshopper Definitions
 The Grasshopper definitions are divided into five main sections:
+
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_GrasshopperOverall.png" alt="drawing" width="700"/>
+
 
 ### Section 1: Design Parameters
 This section sets up design parameters related to the robotic system, specifically for the Universal Robot. It includes configuration of the **end-effector**, which is the tool or device attached to the robot's arm used for performing tasks (e.g., a pen or sharpie for sketching).
@@ -23,10 +24,8 @@ This section deals with methods for sending commands to the robot. Options inclu
 ### Section 5: Visualization
 The final section provides real-time feedback to users, indicating potential issues like operational range violations or limitations in file size for Universal Robots. It also offers tools to simulate robot movements before executing commands on the physical robot.
 
-## 3. Guidance for Advanced Sections
-As a rule of thumb, leave Sections 3 and 5 unchanged unless you have domain expertise.
-
----
+> [!WARNING]  
+> As a rule of thumb, leave Sections 3 and 5 unchanged unless you have domain expertise.
 
 # Interacting with Design Parameters
 
@@ -43,16 +42,19 @@ The **offset from the end-effector** refers to the height of the pen or sharpie 
 - **Exercise A**: Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](#) to learn how to replace the image with one of your choice.
 - **Exercise B**: Uses the Rooster plugin to vectorize raster images. Detailed steps for replacing the image are provided in the exercise.
 
----
-
-# Visualization Section
-
+## Visualization Section
+### Alert system
 Robots have physical and operational limitations, including:
 - **Spatial Limitations**: Restrictions due to the robot's operational range.
 - **Joint Limitations**: Specific angles beyond which joints cannot move.
 - **Singularities**: Situations where multiple joints lose independent control.
 
-The visualization section provides insights into these issues and alerts users when limitations are triggered. For example:
-- **File Size Limitations**: Universal Robots have a maximum file size limit, affecting how many targets can be sent at once. An alternative is using FTP with FileZilla. Refer to [this video](#) for instructions on installing and using FileZilla.
+In addition to these constraints, UR robots have a file size limitation, which can restrict the number of targets that can be sent to the robot in a single operation. The embedded visualization algorithm in the Grasshopper definition provides alerts to users when these limitations are triggered.
 
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_TooMuchTargets.gif" alt="drawing" width="500"/>
+
+### Alternative Solution
+To overcome the file size limitation, you can use FTP with FileZilla to transfer the robot's target files. For a step-by-step guide, refer to [this video](https://www.youtube.com/watch?v=reSI5YjHkCU) on installing and using FileZilla.
+
+### Visualize Robot Motion
 Additionally, the visualization tool in Grasshopper allows users to simulate the robot's trajectory. Click **"Visualize Robot Trajectories"** to enable this feature. It is strongly recommended to simulate the movement before sending commands to the physical robot.
