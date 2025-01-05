@@ -31,16 +31,21 @@ The final section provides real-time feedback to users, indicating potential iss
 
 Several design parameters have been set up to allow user interaction:
 
-## 1. Canvas Parameters
+## Canvas Parameters
 - **Height**: By default, the canvas height is set to 6mm (e.g., for plywood). You can adjust this parameter as needed.
 - **Size**: The canvas size is dictated by the aluminum extrusion, referenced from the Rhino geometry. Moving the extrusion in Rhino adjusts the canvas size.
 
-## 2. End Effector
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry.gif" alt="drawing" width="500"/>
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry02.gif" alt="drawing" width="500"/>
+
+## End Effector
 The **offset from the end-effector** refers to the height of the pen or sharpie relative to the robot's end-effector. Adjust this parameter to see its impact in the Rhino/Grasshopper environment.
 
-## 3. Reference Images
-- **Exercise A**: Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](#) to learn how to replace the image with one of your choice.
-- **Exercise B**: Uses the Rooster plugin to vectorize raster images. Detailed steps for replacing the image are provided in the exercise.
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_EndEffectorDesignParameter.gif" alt="drawing" width="500"/>
+
+## Reference Images
+- **Exercise A**: Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](https://www.youtube.com/watch?v=lzEvzS_YEc0) to learn how to replace the image with one of your choice.
+- **Exercise B**: Uses the Rooster plugin to vectorize raster images. Detailed steps for replacing the image are outlined in the exercise.
 
 ## Visualization Section
 ### Alert system
@@ -51,10 +56,12 @@ Robots have physical and operational limitations, including:
 
 In addition to these constraints, UR robots have a file size limitation, which can restrict the number of targets that can be sent to the robot in a single operation. The embedded visualization algorithm in the Grasshopper definition provides alerts to users when these limitations are triggered.
 
-<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_TooMuchTargets.gif" alt="drawing" width="500"/>
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_TooMuchTargets.gif" alt="drawing" width="500"/>
 
 ### Alternative Solution
 To overcome the file size limitation, you can use FTP with FileZilla to transfer the robot's target files. For a step-by-step guide, refer to [this video](https://www.youtube.com/watch?v=reSI5YjHkCU) on installing and using FileZilla.
 
 ### Visualize Robot Motion
 Additionally, the visualization tool in Grasshopper allows users to simulate the robot's trajectory. Click **"Visualize Robot Trajectories"** to enable this feature. It is strongly recommended to simulate the movement before sending commands to the physical robot.
+
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_TooMuchTargets.gif" alt="drawing" width="500"/>
