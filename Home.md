@@ -1,6 +1,6 @@
 # Welcome to the Wiki!
 
-This Wiki provides a comprehensive guide to setting up and using the Grasshopper definitions designed for sketching tasks with collaborative robot, specifically using Universal Robot (UR). This research project aims to offer a comprehensive documentation for architectural robotic applications. 
+This Wiki provides a comprehensive guide to setting up and using the Grasshopper definitions designed for sketching tasks with collaborative robot, specifically using Universal Robot (UR). 
 
 ## Documentation Overview
 This Wiki is organized into the following sections:
@@ -9,12 +9,15 @@ This Wiki is organized into the following sections:
    Step-by-step instructions for installing the required software, configuring your UR10, and connecting it to Grasshopper.
 
 2. [**Usage Instruction**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/02_Usage-Instructions)  
-   Tutorials and guides for using the system, from basic setup to advanced polishing tasks.
+   Tutorials and guides for navigating the Grasshopper environment.
 
-3. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/03_Troubleshooting-and-FAQ)  
+3. [**Script Overview**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/03_Script Overview)  
+   Explanation of the different Grasshopper scripts and their specific purposes.
+
+4. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/04_Troubleshooting-and-FAQ)  
    Troubleshooting guide for common errors and FAQs.
 
-4. [**References and Resources**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/04_References-and-Resources)  
+5. [**References and Resources**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/05_References-and-Resources)  
    Additional resources, including manuals, research papers, and related projects.
 
 
