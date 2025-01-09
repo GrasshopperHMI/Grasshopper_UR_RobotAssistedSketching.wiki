@@ -29,6 +29,20 @@ The final section provides real-time feedback to users, indicating potential iss
 > [!WARNING]  
 > As a rule of thumb, leave **Sections 3** and **5** unchanged unless you have domain expertise.
 
+## Best Practice
+
+Always lock the Grasshopper solver before opening any Grasshopper file to prevent unintended operations or heavy computations that might occur during file loading. To lock the solver:
+
+**Solution A**
+1. Open Grasshopper.
+2. Go to the `File` menu and select `Preferences`.
+3. Under the `Solver` tab, check the option for Disable Solver on Open.
+
+**Solution B**
+1. Press `Ctrl+Shift+Q` to manually lock the solver before opening a file.
+
+This ensures a safer and smoother workflow, especially when working with robotic control or computationally intensive tasks.
+
 ## Interacting with Design Parameters
 
 Several design parameters have been set up to allow user interaction:
