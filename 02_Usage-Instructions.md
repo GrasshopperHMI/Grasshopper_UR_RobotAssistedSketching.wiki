@@ -24,6 +24,8 @@ This section deals with methods for sending commands to the robot. Options inclu
 ### **Section 5**: Visualization
 The final section provides real-time feedback to users, indicating potential issues like operational range violations or limitations in file size for Universal Robots. It also offers tools to simulate robot movements before executing commands on the physical robot.
 
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_ActivateAnimation.png" alt="CanvasGeometry01" width="500"/>
+
 > [!WARNING]  
 > As a rule of thumb, leave **Sections 3** and **5** unchanged unless you have domain expertise.
 
