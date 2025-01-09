@@ -1,6 +1,3 @@
-
-# **Robotic Sketching with Grasshopper**
-
 This repository contains Grasshopper definitions designed for robotic sketching tasks, focusing on generating and optimising patterns for robotic arms.
 
 ## **Overview**
