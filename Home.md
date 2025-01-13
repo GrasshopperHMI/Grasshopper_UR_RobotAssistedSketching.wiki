@@ -20,4 +20,5 @@ This Wiki is organized into the following sections:
 5. [**References and Resources**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/wiki/05_References-and-Resources)  
    Additional resources, including manuals, research papers, and related projects.
 
-
+# Have questions? 
+Feel free to reach out via email: loyweiwin@gmail.com.
