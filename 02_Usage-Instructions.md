@@ -1,4 +1,4 @@
-This section provides detailed steps for using the Grasshopper definitions effectively.
+This section elaborates on the function of the Grasshopper definitions.
 
 > [!IMPORTANT]  
 > Many components in the Grasshopper definitions reference Rhino geometry. It is strongly recommended to use both assets in tandem to ensure proper functionality.
